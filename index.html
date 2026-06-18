@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>実績紹介 ｜ 業務自動化・AI活用</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a2230;
+    --sub:#5b6573;
+    --line:#e2e6ec;
+    --bg:#f6f7f9;
+    --card:#ffffff;
+    --accent:#1f4e6b;
+    --accent-soft:#eef3f6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans JP",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{background:var(--card);border-bottom:1px solid var(--line)}
+  .hero{padding:64px 0 56px}
+  .eyebrow{font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:700;margin-bottom:16px}
+  h1{font-size:30px;font-weight:700;letter-spacing:.01em;margin-bottom:18px}
+  h1 .sub{display:block;font-size:16px;font-weight:500;color:var(--sub);margin-top:10px;letter-spacing:0}
+  .lead{font-size:15.5px;color:var(--sub);max-width:680px}
+  .tags{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{font-size:13px;font-weight:500;color:var(--accent);background:var(--accent-soft);
+       border:1px solid #d6e2ea;border-radius:4px;padding:5px 12px}
+
+  /* section */
+  section{padding:48px 0}
+  .section-title{font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--sub);
+                 text-transform:uppercase;margin-bottom:24px}
+
+  /* project card */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;
+        padding:32px;margin-bottom:24px}
+  .card .top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .badge{font-size:12px;font-weight:700;color:#fff;background:var(--accent);
+         border-radius:4px;padding:4px 10px;white-space:nowrap}
+  .badge.alt{background:#3a4656}
+  h2{font-size:21px;font-weight:700;margin-bottom:6px}
+  .role{font-size:13px;color:var(--sub);margin-bottom:18px}
+  .desc{font-size:15px;color:#2c3645;margin-bottom:18px}
+  ul.points{list-style:none;margin:0 0 20px}
+  ul.points li{position:relative;padding-left:20px;font-size:14.5px;color:#2c3645;margin-bottom:8px}
+  ul.points li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;
+                       background:var(--accent);border-radius:50%}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .chip{font-size:12.5px;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:4px 10px}
+  .links{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;font-size:13.5px;font-weight:500;text-decoration:none;
+       padding:9px 16px;border-radius:5px;transition:.15s}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#163b52}
+  .btn-ghost{border:1px solid var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* shots */
+  .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+  .shots.single{grid-template-columns:1fr;max-width:560px}
+  .shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;display:block}
+  .shot-note{font-size:12px;color:var(--sub);margin-top:8px}
+
+  /* footer */
+  footer{background:var(--card);border-top:1px solid var(--line);padding:48px 0;margin-top:24px}
+  footer h3{font-size:16px;margin-bottom:12px}
+  footer p{font-size:14px;color:var(--sub);margin-bottom:8px}
+  footer a{color:var(--accent);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .fine{font-size:12px;color:#97a0ac;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+
+  @media(max-width:600px){
+    .hero{padding:48px 0 40px}
+    h1{font-size:25px}
+    .card{padding:24px}
+    .shots{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <div class="eyebrow">実績紹介</div>
+    <h1>業務自動化とAI活用の実装実績
+      <span class="sub">看護師 → 公衆衛生 → AI・医療プロダクト開発 ／ Y.T（Luke）</span>
+    </h1>
+    <p class="lead">
+      「現場の業務知識をAIと自動化に落とし込み、担当者が継続して使える状態まで仕上げる」ことを軸に、
+      見積・請求の自動生成、業務支援AI、医療現場向けアプリなどを個人開発・運用してきました。
+      作って終わりではなく、属人化の解消と実運用を重視しています。
+    </p>
+    <div class="tags">
+      <span class="tag">見積書の自動化（系統A）</span>
+      <span class="tag">AI活用開発の伴走（系統B）</span>
+      <span class="tag">プロンプト設計</span>
+      <span class="tag">業務フロー標準化</span>
+      <span class="tag">Claude Code 運用</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-title">主な実績</div>
+
+    <!-- 本命：見積請求GAS -->
+    <div class="card">
+      <div class="top">
+        <div>
+          <h2>見積・請求・納品書 自動生成システム</h2>
+          <div class="role">Google Apps Script ／ clasp ・個人開発・実機検証済み</div>
+        </div>
+        <span class="badge">系統A 直結</span>
+      </div>
+      <p class="desc">
+        Google スプレッドシートの入力を元に、見積書・請求書・納品書を Google Docs テンプレートへ差し込み、
+        PDF 化して Drive 保存・Gmail 下書き作成まで自動化。「誰が入力しても同じ帳票が出る」状態を作り、
+        担当者依存（属人化）を解消する仕組みです。本案件の「見積書自動化」テーマとほぼ同一の領域です。
+      </p>
+      <ul class="points">
+        <li>金額計算・消費税・端数処理・連番採番は<strong>必ずルールベース</strong>で実装（AIに金額を委ねない設計）</li>
+        <li>AIは送付メール文面の生成のみに限定し、失敗時は定型文へフォールバック</li>
+        <li>機能ごとにファイル分割（設定・計算・採番・Drive保存・メール下書き・AI文面）した保守しやすい構成</li>
+        <li>ルールベースのロジックは <strong>70件のユニットテストが通過</strong>。入力→帳票→PDF→保存の一連フローを実機で検証</li>
+        <li>APIキーはコードに書かず PropertiesService から取得（機微情報の取り扱いに配慮）</li>
+      </ul>
+      <div class="meta">
+        <span class="chip">Google Apps Script</span>
+        <span class="chip">clasp</span>
+        <span class="chip">テスト駆動（70 tests）</span>
+        <span class="chip">PDF / Drive / Gmail 連携</span>
+      </div>
+      <div class="links">
+        <a class="btn btn-primary" href="https://github.com/LukeRui/mitsumori-seikyu-gas" target="_blank" rel="noopener">GitHub でコードを見る</a>
+      </div>
+    </div>
+
+    <!-- 補助金AI -->
+    <div class="card">
+      <div class="top">
+        <div>
+          <h2>補助金・助成金 申請サポートAI</h2>
+          <div class="role">Next.js ／ 生成AI 活用・個人開発</div>
+        </div>
+        <span class="badge alt">プロンプト設計</span>
+      </div>
+      <p class="desc">
+        企業情報を入力すると、対象となりうる補助金・助成金の候補抽出から申請ドラフト作成までを支援するツール。
+        専門知識をプロンプトと業務フローに落とし込み、「詳しくない人でも申請の入口に立てる」ことを目指しました。
+        業務知識のAI化・標準化という点で、見積自動化とも通じる設計思想です。
+      </p>
+      <ul class="points">
+        <li>企業属性の入力フォームから候補をスコアリングして提示</li>
+        <li>申請ドラフトを段階的に生成（候補抽出 → 比較 → 下書き）</li>
+        <li>専門領域の知識を構造化してプロンプトに反映</li>
+      </ul>
+      <div class="shots">
+        <figure><img src="img/hojokin-04-full.png" alt="補助金AI 入力フォーム画面"></figure>
+        <figure><img src="img/hojokin-02-candidates.png" alt="補助金AI 候補提示画面"></figure>
+      </div>
+      <p class="shot-note">画面はいずれもデモ用データ。実在の企業・個人情報は含みません。</p>
+    </div>
+
+    <!-- トンタップ -->
+    <div class="card">
+      <div class="top">
+        <div>
+          <h2>夜勤の頓服記録アプリ（PRNote）</h2>
+          <div class="role">看護現場向け ／ 個人開発・現場知見ベース</div>
+        </div>
+        <span class="badge alt">現場業務の理解</span>
+      </div>
+      <p class="desc">
+        夜勤帯の看護現場で、頓服薬の投与をタップ操作で素早く記録し、申し送りまでつなげるアプリ。
+        暗所・手袋・片手・短時間という過酷な業務環境を前提に、迷わず使えるUIを設計しました。
+        「現場の業務を観察し、誰でも使える形に落とす」という、本案件と共通する姿勢で作っています。
+      </p>
+      <ul class="points">
+        <li>薬剤をカテゴリ別に大きなボタンで配置し、片手・短時間で記録完了</li>
+        <li>状況メモをワンタップで付与し、申し送りへ自動連携</li>
+        <li>夜勤を想定したダークUI・高コントラストで可読性を確保</li>
+      </ul>
+      <div class="shots">
+        <figure><img src="img/tontap-grid.png" alt="頓服記録アプリ グリッド画面"></figure>
+        <figure><img src="img/tontap-registered.png" alt="頓服記録アプリ 記録画面"></figure>
+      </div>
+      <p class="shot-note">画面はデモ用データ（部屋番号・薬剤名はサンプル）。患者個人情報は含みません。</p>
+    </div>
+
+    <!-- エアコンアドバイザー -->
+    <div class="card">
+      <div class="top">
+        <div>
+          <h2>エアコン購入アドバイザー</h2>
+          <div class="role">Next.js ／ 公開データ活用・個人開発</div>
+        </div>
+        <span class="badge alt">実データ活用</span>
+      </div>
+      <p class="desc">
+        東京ゼロエミの公式対象機種データを取り込み、畳数・メーカー・予算などの条件から、
+        補助ポイントを含めた「実質負担」と「お得度」を算出して比較できるツール。
+        公開データを実務で使える形に整える、データハンドリングの実例です。
+      </p>
+      <ul class="points">
+        <li>1,000機種超のデータから条件に合う候補を絞り込み・並べ替え</li>
+        <li>公式の補助ポイントと入力価格から実質負担・予算判定を自動計算</li>
+        <li>算出根拠（公式CSV実値）を明示し、推測と事実を区別</li>
+      </ul>
+      <div class="shots single">
+        <figure><img src="img/saa-final.png" alt="エアコン購入アドバイザー 比較画面"></figure>
+      </div>
+      <p class="shot-note">画面はデモ用表示。価格は入力例です。</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h3>本案件について</h3>
+    <p>系統A（見積書自動化）・系統B（Claude Code 伴走）ともに対応可能です。特に系統Aは上記の実績が直接活かせます。</p>
+    <p>GitHub： <a href="https://github.com/LukeRui" target="_blank" rel="noopener">github.com/LukeRui</a></p>
+    <p class="fine">
+      本ページは応募時の実績紹介を目的とした非公開ポートフォリオです。掲載画面はすべてデモ用データで、
+      実在の患者・顧客・企業の個人情報は含みません。検索エンジンには登録していません。
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
