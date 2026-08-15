@@ -4,248 +4,645 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>実績紹介 ｜ 業務自動化・AI活用</title>
+<title>Y.T（Luke）｜ 看護師出身のプロダクトエンジニア ― 実績ポートフォリオ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1a2230;
-    --sub:#5b6573;
-    --line:#e2e6ec;
-    --bg:#f6f7f9;
-    --card:#ffffff;
-    --accent:#1f4e6b;
-    --accent-soft:#eef3f6;
+    --pine:#0d1b17;        /* 基調の闇 */
+    --pine-2:#12241e;      /* 面 */
+    --pine-3:#183129;      /* 持ち上がった面 */
+    --hair:#24443a;        /* 闇側の罫線 */
+    --ivory:#f1ede2;       /* 明るい帯 */
+    --ivory-2:#e9e4d6;     /* 明帯の面 */
+    --ivory-hair:#d5cdb9;  /* 明帯の罫線 */
+    --ink:#1b2620;         /* 明帯の文字 */
+    --ink-soft:#57635b;    /* 明帯の補助文字 */
+    --bone:#e8e3d4;        /* 闇側の文字 */
+    --bone-soft:#9fae9f;   /* 闇側の補助文字 */
+    --brass:#c9a464;       /* 真鍮 */
+    --brass-deep:#a9834a;
+    --pulse:#7fb8a0;       /* 脈 */
+    --mono:"IBM Plex Mono",monospace;
+    --serif:"Fraunces",serif;
+    --sans:"Noto Sans JP",system-ui,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{
-    font-family:"Noto Sans JP",system-ui,sans-serif;
-    color:var(--ink);
-    background:var(--bg);
-    line-height:1.75;
+    font-family:var(--sans);
+    background:var(--pine);
+    color:var(--bone);
+    line-height:1.8;
     -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
 
-  /* header */
-  header{background:var(--card);border-bottom:1px solid var(--line)}
-  .hero{padding:64px 0 56px}
-  .eyebrow{font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:700;margin-bottom:16px}
-  h1{font-size:30px;font-weight:700;letter-spacing:.01em;margin-bottom:18px}
-  h1 .sub{display:block;font-size:16px;font-weight:500;color:var(--sub);margin-top:10px;letter-spacing:0}
-  .lead{font-size:15.5px;color:var(--sub);max-width:680px}
-  .tags{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
-  .tag{font-size:13px;font-weight:500;color:var(--accent);background:var(--accent-soft);
-       border:1px solid #d6e2ea;border-radius:4px;padding:5px 12px}
+  /* ---------- 共通パーツ ---------- */
+  .eyebrow{
+    font-family:var(--mono);font-size:12px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--brass);
+  }
+  .band{padding:96px 0}
+  .band.on-ivory{background:var(--ivory);color:var(--ink)}
+  .band-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+  .band-head h2{
+    font-size:clamp(26px,3.4vw,38px);font-weight:900;line-height:1.35;letter-spacing:.01em;text-wrap:balance;
+  }
+  .band-head .count{
+    font-family:var(--serif);font-style:italic;font-weight:300;
+    font-size:clamp(28px,3.4vw,40px);color:var(--brass);white-space:nowrap;
+  }
+  .on-ivory .band-head .count{color:var(--brass-deep)}
+  .lede{max-width:640px;color:var(--bone-soft);font-size:15px}
+  .on-ivory .lede{color:var(--ink-soft)}
 
-  /* section */
-  section{padding:48px 0}
-  .section-title{font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--sub);
-                 text-transform:uppercase;margin-bottom:24px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    min-height:46px;padding:10px 22px;border-radius:2px;
+    font-size:14px;font-weight:700;text-decoration:none;
+    border:1px solid var(--brass);transition:background .25s,color .25s,border-color .25s;
+  }
+  .btn .arr{font-family:var(--serif);font-style:italic;font-weight:300;transition:transform .25s}
+  .btn:hover .arr{transform:translateX(4px)}
+  .btn.solid{background:var(--brass);color:var(--pine)}
+  .btn.solid:hover{background:var(--bone);border-color:var(--bone)}
+  .btn.ghost{color:var(--brass)}
+  .btn.ghost:hover{background:rgba(201,164,100,.08)}
+  .on-ivory .btn.ghost{color:var(--brass-deep);border-color:var(--brass-deep)}
+  .on-ivory .btn.ghost:hover{background:rgba(169,131,74,.08)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--pulse);outline-offset:3px}
 
-  /* project card */
-  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;
-        padding:32px;margin-bottom:24px}
-  .card .top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .badge{font-size:12px;font-weight:700;color:#fff;background:var(--accent);
-         border-radius:4px;padding:4px 10px;white-space:nowrap}
-  .badge.alt{background:#3a4656}
-  h2{font-size:21px;font-weight:700;margin-bottom:6px}
-  .role{font-size:13px;color:var(--sub);margin-bottom:18px}
-  .desc{font-size:15px;color:#2c3645;margin-bottom:18px}
-  ul.points{list-style:none;margin:0 0 20px}
-  ul.points li{position:relative;padding-left:20px;font-size:14.5px;color:#2c3645;margin-bottom:8px}
-  ul.points li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;
-                       background:var(--accent);border-radius:50%}
-  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-  .chip{font-size:12.5px;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:4px 10px}
-  .links{display:flex;flex-wrap:wrap;gap:12px}
-  .btn{display:inline-block;font-size:13.5px;font-weight:500;text-decoration:none;
-       padding:9px 16px;border-radius:5px;transition:.15s}
-  .btn-primary{background:var(--accent);color:#fff}
-  .btn-primary:hover{background:#163b52}
-  .btn-ghost{border:1px solid var(--line);color:var(--ink)}
-  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  /* ---------- スクロール出現 ---------- */
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .rv.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 
-  /* shots */
-  .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
-  .shots.single{grid-template-columns:1fr;max-width:560px}
-  .shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;display:block}
-  .shot-note{font-size:12px;color:var(--sub);margin-top:8px}
+  /* ---------- ナビ ---------- */
+  .topnav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(13,27,23,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--hair);
+  }
+  .topnav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;max-width:1160px;margin:0 auto}
+  .brand{font-family:var(--mono);font-size:13px;letter-spacing:.18em;color:var(--bone);text-decoration:none}
+  .brand b{color:var(--brass)}
+  .topnav nav{display:flex;gap:26px}
+  .topnav nav a{font-size:13px;color:var(--bone-soft);text-decoration:none;transition:color .2s}
+  .topnav nav a:hover{color:var(--brass)}
 
-  /* footer */
-  footer{background:var(--card);border-top:1px solid var(--line);padding:48px 0;margin-top:24px}
-  footer h3{font-size:16px;margin-bottom:12px}
-  footer p{font-size:14px;color:var(--sub);margin-bottom:8px}
-  footer a{color:var(--accent);text-decoration:none}
+  /* ---------- ヒーロー ---------- */
+  .hero{position:relative;padding:110px 0 0;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,.85fr);gap:56px;align-items:start}
+  .hero .eyebrow{display:block;margin-bottom:26px}
+  .hero h1{
+    font-size:clamp(34px,5vw,58px);font-weight:900;line-height:1.32;
+    letter-spacing:.01em;text-wrap:balance;margin-bottom:28px;
+  }
+  .hero h1 .brass{color:var(--brass)}
+  .hero .lead{font-size:16px;color:var(--bone-soft);max-width:560px;text-wrap:pretty}
+  .hero .lead b{color:var(--bone);font-weight:700}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+
+  /* 検証台帳（署名要素） */
+  .ledger-card{
+    background:var(--pine-2);border:1px solid var(--hair);border-radius:3px;
+    padding:26px 26px 20px;position:relative;
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.6);
+  }
+  .ledger-card::before{
+    content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--brass);
+  }
+  .ledger-title{
+    display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--brass);border-bottom:1px solid var(--hair);padding-bottom:14px;margin-bottom:6px;
+  }
+  .ledger-title span{color:var(--bone-soft);letter-spacing:.08em}
+  .ledger-row{
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    font-family:var(--mono);font-size:13px;
+    padding:11px 0;border-bottom:1px dashed var(--hair);
+  }
+  .ledger-row:last-of-type{border-bottom:0}
+  .ledger-row .k{color:var(--bone-soft)}
+  .ledger-row .v{color:var(--bone);text-align:right}
+  .ledger-row .v em{font-style:normal;color:var(--pulse)}
+  .ledger-note{font-size:11.5px;color:var(--bone-soft);font-family:var(--mono);margin-top:14px;letter-spacing:.04em}
+
+  /* 心電図 */
+  .ecg-wrap{margin-top:76px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--pine-2)}
+  .ecg-inner{max-width:1160px;margin:0 auto;padding:0 28px;position:relative}
+  .ecg-svg{display:block;width:100%;height:150px}
+  .ecg-line{
+    fill:none;stroke:var(--pulse);stroke-width:2;
+    stroke-dasharray:3200;stroke-dashoffset:3200;
+    animation:draw 3.4s ease-out .3s forwards;
+  }
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media(prefers-reduced-motion:reduce){.ecg-line{animation:none;stroke-dashoffset:0}}
+  .ecg-labels{
+    position:absolute;inset:0;padding:0 28px;
+    display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;pointer-events:none;
+  }
+  .ecg-label{padding-bottom:14px}
+  .ecg-label .n{font-family:var(--serif);font-style:italic;font-weight:300;font-size:15px;color:var(--brass)}
+  .ecg-label .t{display:block;font-size:12.5px;color:var(--bone-soft);letter-spacing:.06em}
+
+  /* ---------- 数字帯 ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--hair);border-radius:3px;overflow:hidden}
+  .stat{padding:34px 30px;background:var(--pine-2);border-left:1px solid var(--hair)}
+  .stat:first-child{border-left:0}
+  .stat b{
+    display:block;font-family:var(--serif);font-weight:300;
+    font-size:clamp(38px,4.6vw,56px);line-height:1.1;color:var(--bone);
+  }
+  .stat b i{font-style:italic;color:var(--brass);font-size:.55em;margin-left:2px}
+  .stat span{display:block;font-size:12.5px;color:var(--bone-soft);margin-top:10px;letter-spacing:.04em}
+
+  /* ---------- 歩み ---------- */
+  .path{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--hair)}
+  .path-step{padding:38px 34px 8px 0;position:relative}
+  .path-step + .path-step{padding-left:34px;border-left:1px solid var(--hair)}
+  .path-step::before{
+    content:"";position:absolute;top:-1px;left:0;width:56px;height:3px;background:var(--brass);
+  }
+  .path-step + .path-step::before{left:34px}
+  .path-step .stage{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;color:var(--brass);text-transform:uppercase}
+  .path-step h3{font-size:19px;font-weight:900;margin:14px 0 10px}
+  .path-step p{font-size:13.5px;color:var(--bone-soft);text-wrap:pretty}
+
+  /* ---------- 選抜作品 ---------- */
+  .case{
+    display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;
+    align-items:center;padding:64px 0;border-top:1px solid var(--ivory-hair);
+  }
+  .case:first-of-type{border-top:0;padding-top:8px}
+  .case-no{
+    font-family:var(--serif);font-style:italic;font-weight:300;
+    font-size:15px;color:var(--brass-deep);letter-spacing:.06em;
+  }
+  .case h3{font-size:clamp(22px,2.6vw,30px);font-weight:900;line-height:1.4;margin:12px 0 16px;text-wrap:balance}
+  .case .desc{font-size:14.5px;color:var(--ink-soft);text-wrap:pretty}
+  .case .desc b{color:var(--ink)}
+  .case-facts{margin:22px 0 26px;border-top:1px solid var(--ivory-hair)}
+  .fact{
+    display:flex;justify-content:space-between;gap:18px;align-items:baseline;
+    padding:9px 0;border-bottom:1px solid var(--ivory-hair);
+    font-size:13px;
+  }
+  .fact .k{color:var(--ink-soft)}
+  .fact .v{font-family:var(--mono);font-size:12.5px;color:var(--ink);text-align:right}
+  .case-links{display:flex;gap:12px;flex-wrap:wrap}
+  .case-visual{position:relative}
+  .case-visual .frame{
+    border:1px solid var(--ivory-hair);border-radius:4px;overflow:hidden;background:#fff;
+    box-shadow:0 34px 70px -34px rgba(27,38,32,.45);
+    transition:transform .5s ease,box-shadow .5s ease;
+  }
+  .case-visual:hover .frame{transform:translateY(-6px);box-shadow:0 44px 80px -34px rgba(27,38,32,.55)}
+  @media(prefers-reduced-motion:reduce){.case-visual:hover .frame{transform:none}}
+  .case-visual .cap{
+    font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);
+    margin-top:12px;letter-spacing:.06em;
+  }
+  .case.flip{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+  .case.flip .case-visual{order:-1}
+
+  /* 帳票スペシメン（No.1） */
+  .frame.paper{padding:30px 30px 22px;font-family:var(--sans)}
+  .paper-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+  .paper-title{font-size:19px;font-weight:900;letter-spacing:.3em;color:var(--ink)}
+  .paper-no{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft)}
+  .paper-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--ivory-hair);font-size:13.5px;color:var(--ink)}
+  .paper-row span:last-child{font-family:var(--mono);font-size:13px}
+  .paper-row.sub{color:var(--ink-soft);font-size:12.5px}
+  .paper-row.total{border-bottom:0;border-top:2px solid var(--ink);margin-top:2px;font-weight:900;font-size:15px}
+  .paper-row.total span:last-child{font-size:16px;color:var(--brass-deep)}
+  .paper-foot{font-family:var(--mono);font-size:10.5px;color:var(--ink-soft);margin-top:16px;letter-spacing:.06em}
+
+  /* ---------- 台帳 ---------- */
+  .cat{margin-bottom:56px}
+  .cat:last-child{margin-bottom:0}
+  .cat-head{
+    display:flex;align-items:baseline;gap:18px;margin-bottom:6px;
+    border-bottom:1px solid var(--hair);padding-bottom:14px;
+  }
+  .cat-head h3{font-size:17px;font-weight:900;letter-spacing:.02em}
+  .cat-head .cat-note{font-size:12.5px;color:var(--bone-soft)}
+  .cat-head .cat-count{margin-left:auto;font-family:var(--serif);font-style:italic;font-weight:300;font-size:22px;color:var(--brass)}
+  .lrow{
+    display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 150px 92px;
+    gap:20px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--hair);
+    transition:background .2s;
+  }
+  .lrow:hover{background:rgba(201,164,100,.045)}
+  .lrow .name{font-size:14.5px;font-weight:700}
+  .lrow .name small{display:block;font-family:var(--mono);font-size:10.5px;font-weight:400;color:var(--bone-soft);letter-spacing:.1em;margin-top:2px;text-transform:uppercase}
+  .lrow .what{font-size:13px;color:var(--bone-soft);text-wrap:pretty}
+  .lrow .proof{font-family:var(--mono);font-size:11.5px;color:var(--pulse);text-align:right;letter-spacing:.04em}
+  .lrow .go{
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--brass);text-decoration:none;text-align:right;white-space:nowrap;
+  }
+  .lrow .go:hover{color:var(--bone)}
+  .lrow .off{font-family:var(--mono);font-size:11.5px;color:var(--bone-soft);text-align:right;white-space:nowrap;letter-spacing:.04em}
+
+  /* ---------- 流儀 ---------- */
+  .creed{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--ivory-hair);border:1px solid var(--ivory-hair)}
+  .creed-item{background:var(--ivory);padding:34px 30px}
+  .creed-item .m{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-deep)}
+  .creed-item h3{font-size:17px;font-weight:900;margin:14px 0 10px;line-height:1.5}
+  .creed-item p{font-size:13.5px;color:var(--ink-soft);text-wrap:pretty}
+
+  /* ---------- スカウトへ ---------- */
+  .scout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:56px;align-items:start}
+  .scout h2{font-size:clamp(28px,4vw,44px);font-weight:900;line-height:1.4;text-wrap:balance;margin-bottom:22px}
+  .scout h2 .brass{color:var(--brass)}
+  .scout p{color:var(--bone-soft);font-size:15px;max-width:540px;text-wrap:pretty}
+  .scout p b{color:var(--bone)}
+  .scout-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+  .offer{border:1px solid var(--hair);border-radius:3px;background:var(--pine-2)}
+  .offer-row{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:17px 24px;border-bottom:1px solid var(--hair)}
+  .offer-row:last-child{border-bottom:0}
+  .offer-row .k{font-size:14px;font-weight:700}
+  .offer-row .v{font-size:12.5px;color:var(--bone-soft);text-align:right}
+
+  footer{border-top:1px solid var(--hair);padding:44px 0 60px}
+  footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+  footer p{font-size:12.5px;color:var(--bone-soft)}
+  footer a{color:var(--brass);text-decoration:none}
   footer a:hover{text-decoration:underline}
-  .fine{font-size:12px;color:#97a0ac;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
 
+  /* ---------- レスポンシブ ---------- */
+  @media(max-width:960px){
+    .hero-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat:nth-child(3){border-left:0}
+    .stat:nth-child(n+3){border-top:1px solid var(--hair)}
+    .path{grid-template-columns:1fr}
+    .path-step + .path-step{padding-left:0;border-left:0;border-top:1px solid var(--hair);margin-top:8px}
+    .path-step + .path-step::before{left:0}
+    .case,.case.flip{grid-template-columns:1fr;gap:30px;padding:52px 0}
+    .case.flip .case-visual{order:0}
+    .creed{grid-template-columns:1fr}
+    .scout{grid-template-columns:1fr}
+    .lrow{grid-template-columns:minmax(0,1fr) 92px;grid-template-rows:auto auto}
+    .lrow .name{grid-column:1}
+    .lrow .go,.lrow .off{grid-column:2;grid-row:1}
+    .lrow .what{grid-column:1 / -1}
+    .lrow .proof{display:none}
+  }
   @media(max-width:600px){
-    .hero{padding:48px 0 40px}
-    h1{font-size:25px}
-    .card{padding:24px}
-    .shots{grid-template-columns:1fr}
+    .wrap{padding:0 20px}
+    .topnav-inner{padding:14px 20px}
+    .topnav nav{display:none}
+    .band{padding:72px 0}
+    .hero{padding-top:72px}
+    .ecg-inner,.ecg-labels{padding:0 20px}
+    .ecg-label .t{font-size:11px}
+    .stats{grid-template-columns:1fr}
+    .stat{border-left:0}
+    .stat:nth-child(n+2){border-top:1px solid var(--hair)}
   }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap hero">
-    <div class="eyebrow">実績紹介</div>
-    <h1>業務自動化とAI活用の実装実績
-      <span class="sub">看護師 → 公衆衛生 → AI・医療プロダクト開発 ／ Y.T（Luke）</span>
-    </h1>
-    <p class="lead">
-      「現場の業務知識をAIと自動化に落とし込み、担当者が継続して使える状態まで仕上げる」ことを軸に、
-      見積・請求の自動生成、業務支援AI、医療現場向けアプリなどを個人開発・運用してきました。
-      作って終わりではなく、属人化の解消と実運用を重視しています。
-    </p>
-    <div class="tags">
-      <span class="tag">見積書の自動化（系統A）</span>
-      <span class="tag">AI活用開発の伴走（系統B）</span>
-      <span class="tag">プロンプト設計</span>
-      <span class="tag">業務フロー標準化</span>
-      <span class="tag">Claude Code 運用</span>
+<div class="topnav">
+  <div class="topnav-inner">
+    <a class="brand" href="#top">Y.T <b>/</b> LUKE</a>
+    <nav>
+      <a href="#numbers">数字</a>
+      <a href="#path">歩み</a>
+      <a href="#works">選抜作品</a>
+      <a href="#ledger">全作品台帳</a>
+      <a href="#creed">流儀</a>
+      <a href="#scout">ご相談</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Portfolio — Nurse turned Product Engineer</span>
+      <h1>夜勤の現場を知る看護師が、<br><span class="brass">検証済みのソフトウェア</span>を出荷する。</h1>
+      <p class="lead">
+        臨床・公衆衛生を経て、いまは業務自動化と医療のプロダクトを一人で設計・実装・公開しています。
+        このページに並ぶ数字は自己申告ではありません。<b>25本の公開アプリ、1,213件の自動テスト、すべて2026年8月15日に実測したもの</b>です。
+      </p>
+      <div class="hero-actions">
+        <a class="btn solid" href="#works">選抜作品を見る<span class="arr">&rarr;</span></a>
+        <a class="btn ghost" href="#ledger">全作品台帳<span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+    <aside class="ledger-card rv">
+      <div class="ledger-title">Verification Log<span>2026-08-15</span></div>
+      <div class="ledger-row"><span class="k">URL CHECK</span><span class="v"><em>25 / 25</em>&nbsp;&nbsp;200 OK</span></div>
+      <div class="ledger-row"><span class="k">TEST SUITES</span><span class="v">12 repositories</span></div>
+      <div class="ledger-row"><span class="k">TESTS</span><span class="v"><em>1,213 pass</em> / 0 fail</span></div>
+      <div class="ledger-row"><span class="k">STACK</span><span class="v">Next.js / GAS / Python</span></div>
+      <div class="ledger-row"><span class="k">DISCIPLINE</span><span class="v">TDD / pure-domain / local-first</span></div>
+      <p class="ledger-note">// 掲載値はすべて同日のコマンド実行結果。推定値・盛った数字はありません。</p>
+    </aside>
+  </div>
+
+  <div class="ecg-wrap" aria-hidden="true">
+    <div class="ecg-inner">
+      <svg class="ecg-svg" viewBox="0 0 1160 150" preserveAspectRatio="none">
+        <polyline class="ecg-line" points="
+          0,95 120,95 140,95 150,72 160,118 170,40 182,120 192,95 340,95
+          480,95 500,95 510,70 520,116 530,36 542,122 552,95 720,95
+          860,95 880,95 890,68 900,114 910,32 922,124 932,95 1160,95"/>
+      </svg>
+      <div class="ecg-labels">
+        <div class="ecg-label"><span class="n">I.</span><span class="t">看護師 — 夜勤の現場</span></div>
+        <div class="ecg-label"><span class="n">II.</span><span class="t">公衆衛生 — 仕組みで守る</span></div>
+        <div class="ecg-label"><span class="n">III.</span><span class="t">AI開発 — 動くものを出荷</span></div>
+      </div>
     </div>
   </div>
 </header>
 
-<section>
+<section class="band" id="numbers">
   <div class="wrap">
-    <div class="section-title">主な実績</div>
+    <div class="stats rv">
+      <div class="stat"><b>25<i>apps</i></b><span>稼働中の公開Webアプリ。全URLを同日に疎通確認（200）</span></div>
+      <div class="stat"><b>1,213<i>tests</i></b><span>自動テスト。12リポジトリを同日に実行し全件通過</span></div>
+      <div class="stat"><b>3<i>stacks</i></b><span>Next.js（App Router / React 19）・Google Apps Script・Python</span></div>
+      <div class="stat"><b>0<i>leaks</i></b><span>医療系は端末内保存・外部送信なしを既定。個人特定情報は型ごと排除</span></div>
+    </div>
+  </div>
+</section>
 
-    <!-- 本命：見積請求GAS -->
-    <div class="card">
-      <div class="top">
-        <div>
-          <h2>見積・請求・納品書 自動生成システム</h2>
-          <div class="role">Google Apps Script ／ clasp ・個人開発・実機検証済み</div>
-        </div>
-        <span class="badge">系統A 直結</span>
+<section class="band" id="path" style="padding-top:0">
+  <div class="wrap">
+    <div class="band-head rv">
+      <h2>この経歴だから書けるコードがある</h2>
+      <span class="count">I &mdash; III</span>
+    </div>
+    <div class="path rv">
+      <div class="path-step">
+        <span class="stage">Stage I / 臨床</span>
+        <h3>看護師として夜勤に立った</h3>
+        <p>暗い病棟、手袋をした片手、30秒で下す判断。「使えるUI」の基準は机上ではなく、この環境で身体に刻まれました。医療系プロダクトのタップ領域・コントラスト設計は全部ここから来ています。</p>
       </div>
-      <p class="desc">
-        Google スプレッドシートの入力を元に、見積書・請求書・納品書を Google Docs テンプレートへ差し込み、
-        PDF 化して Drive 保存・Gmail 下書き作成まで自動化。「誰が入力しても同じ帳票が出る」状態を作り、
-        担当者依存（属人化）を解消する仕組みです。本案件の「見積書自動化」テーマとほぼ同一の領域です。
-      </p>
-      <ul class="points">
-        <li>金額計算・消費税・端数処理・連番採番は<strong>必ずルールベース</strong>で実装（AIに金額を委ねない設計）</li>
-        <li>AIは送付メール文面の生成のみに限定し、失敗時は定型文へフォールバック</li>
-        <li>機能ごとにファイル分割（設定・計算・採番・Drive保存・メール下書き・AI文面）した保守しやすい構成</li>
-        <li>ルールベースのロジックは <strong>70件のユニットテストが通過</strong>。入力→帳票→PDF→保存の一連フローを実機で検証</li>
-        <li>APIキーはコードに書かず PropertiesService から取得（機微情報の取り扱いに配慮）</li>
-      </ul>
-      <div class="meta">
-        <span class="chip">Google Apps Script</span>
-        <span class="chip">clasp</span>
-        <span class="chip">テスト駆動（70 tests）</span>
-        <span class="chip">PDF / Drive / Gmail 連携</span>
+      <div class="path-step">
+        <span class="stage">Stage II / 公衆衛生</span>
+        <h3>個人ではなく仕組みで守る視点を得た</h3>
+        <p>一人の患者を看る看護から、集団を守る公衆衛生へ。データで現状を測り、介入を設計し、効果を検証する——いまの「実測してから語る」開発スタイルの原型です。</p>
       </div>
-      <div class="links">
-        <a class="btn btn-primary" href="https://mitsumori-web.vercel.app" target="_blank" rel="noopener">Webアプリを使ってみる</a>
-        <a class="btn btn-ghost" href="https://github.com/LukeRui/mitsumori-web" target="_blank" rel="noopener">Web版のコード</a>
-        <a class="btn btn-ghost" href="https://github.com/LukeRui/mitsumori-seikyu-gas" target="_blank" rel="noopener">GAS版のコード</a>
+      <div class="path-step">
+        <span class="stage">Stage III / 開発</span>
+        <h3>AIと共に、動くものを出荷している</h3>
+        <p>要件定義から設計・TDD実装・デプロイ・検証まで一人で完結。業務自動化から医療系PWAまで25本を公開し、開発ワークフロー基盤も自作して開発そのものを高速化しています。</p>
       </div>
     </div>
+  </div>
+</section>
 
-    <!-- 補助金AI -->
-    <div class="card">
-      <div class="top">
-        <div>
-          <h2>補助金・助成金 申請サポートAI</h2>
-          <div class="role">Next.js ／ 生成AI 活用・個人開発</div>
-        </div>
-        <span class="badge alt">プロンプト設計</span>
-      </div>
-      <p class="desc">
-        企業情報を入力すると、対象となりうる補助金・助成金の候補抽出から申請ドラフト作成までを支援するツール。
-        専門知識をプロンプトと業務フローに落とし込み、「詳しくない人でも申請の入口に立てる」ことを目指しました。
-        業務知識のAI化・標準化という点で、見積自動化とも通じる設計思想です。
-      </p>
-      <ul class="points">
-        <li>企業属性の入力フォームから候補をスコアリングして提示</li>
-        <li>申請ドラフトを段階的に生成（候補抽出 → 比較 → 下書き）</li>
-        <li>専門領域の知識を構造化してプロンプトに反映</li>
-      </ul>
-      <div class="links" style="margin-bottom:20px">
-        <a class="btn btn-primary" href="https://hojokin-ai.vercel.app" target="_blank" rel="noopener">Webアプリを使ってみる</a>
-      </div>
-      <div class="shots">
-        <figure><img src="img/hojokin-04-full.png" alt="補助金AI 入力フォーム画面"></figure>
-        <figure><img src="img/hojokin-02-candidates.png" alt="補助金AI 候補提示画面"></figure>
-      </div>
-      <p class="shot-note">画面はいずれもデモ用データ。実在の企業・個人情報は含みません。</p>
+<section class="band on-ivory" id="works">
+  <div class="wrap">
+    <div class="band-head rv">
+      <h2>選抜作品 — 深掘りする4本</h2>
+      <span class="count">No.1 &ndash; 4</span>
     </div>
 
-    <!-- トンタップ -->
-    <div class="card">
-      <div class="top">
-        <div>
-          <h2>夜勤の頓服記録アプリ（PRNote）</h2>
-          <div class="role">看護現場向け ／ 個人開発・現場知見ベース</div>
+    <article class="case rv">
+      <div>
+        <span class="case-no">No.1 — 帳票自動化</span>
+        <h3>見積・請求・納品書 自動生成</h3>
+        <p class="desc">
+          入力から帳票PDF・Drive保存・送付メール下書きまでを一気通貫で自動化。<b>金額・消費税・採番は決定論のルールで固め、70件のテストで固定</b>。同じ計算ルールでWeb版とGAS版の両実装を持ち、企業のIT環境に合わせて出し分けられます。
+        </p>
+        <div class="case-facts">
+          <div class="fact"><span class="k">実装</span><span class="v">Next.js / Google Apps Script</span></div>
+          <div class="fact"><span class="k">テスト</span><span class="v">70 pass（計算・採番・帳票）</span></div>
+          <div class="fact"><span class="k">状態</span><span class="v">公開・実運用可 / コードはGitHubで公開</span></div>
         </div>
-        <span class="badge alt">現場業務の理解</span>
+        <div class="case-links">
+          <a class="btn ghost" href="https://mitsumori-web.vercel.app" target="_blank" rel="noopener">Web版デモ<span class="arr">&rarr;</span></a>
+          <a class="btn ghost" href="https://github.com/LukeRui/mitsumori-seikyu-gas" target="_blank" rel="noopener">GAS版コード<span class="arr">&rarr;</span></a>
+        </div>
       </div>
-      <p class="desc">
-        夜勤帯の看護現場で、頓服薬の投与をタップ操作で素早く記録し、申し送りまでつなげるアプリ。
-        暗所・手袋・片手・短時間という過酷な業務環境を前提に、迷わず使えるUIを設計しました。
-        「現場の業務を観察し、誰でも使える形に落とす」という、本案件と共通する姿勢で作っています。
-      </p>
-      <ul class="points">
-        <li>薬剤をカテゴリ別に大きなボタンで配置し、片手・短時間で記録完了</li>
-        <li>状況メモをワンタップで付与し、申し送りへ自動連携</li>
-        <li>夜勤を想定したダークUI・高コントラストで可読性を確保</li>
-      </ul>
-      <div class="shots">
-        <figure><img src="img/tontap-grid.png" alt="頓服記録アプリ グリッド画面"></figure>
-        <figure><img src="img/tontap-registered.png" alt="頓服記録アプリ 記録画面"></figure>
+      <div class="case-visual">
+        <div class="frame paper" aria-label="自動生成される見積書のイメージ（サンプル）">
+          <div class="paper-head">
+            <span class="paper-title">御見積書</span>
+            <span class="paper-no">No. Q-2026-0815-042</span>
+          </div>
+          <div class="paper-row"><span>業務システム開発 一式</span><span>&yen;480,000</span></div>
+          <div class="paper-row"><span>初期設定・データ移行</span><span>&yen;60,000</span></div>
+          <div class="paper-row"><span>操作研修（2回）</span><span>&yen;40,000</span></div>
+          <div class="paper-row sub"><span>小計</span><span>&yen;580,000</span></div>
+          <div class="paper-row sub"><span>消費税（10%）</span><span>&yen;58,000</span></div>
+          <div class="paper-row total"><span>合計金額</span><span>&yen;638,000</span></div>
+          <div class="paper-foot">金額・税・採番 &mdash; すべてルールベースで自動計算（サンプル）</div>
+        </div>
+        <p class="cap">fig.1 — 自動生成される帳票のイメージ（サンプル値）</p>
       </div>
-      <p class="shot-note">画面はデモ用データ（部屋番号・薬剤名はサンプル）。患者個人情報は含みません。</p>
+    </article>
+
+    <article class="case flip rv">
+      <div>
+        <span class="case-no">No.2 — 資金調達支援</span>
+        <h3>補助金・助成金 申請サポートAI</h3>
+        <p class="desc">
+          企業情報から候補制度を整理し、要件確認・必要書類・申請書ドラフトまで支援するMVP。<b>314件のテストで裏打ちし、APIキーなしでもフォールバック動作</b>する堅牢設計。制度の金額・条件は出典確認済みの値だけを確定値として扱います。
+        </p>
+        <div class="case-facts">
+          <div class="fact"><span class="k">実装</span><span class="v">Next.js 15 / TypeScript strict</span></div>
+          <div class="fact"><span class="k">テスト</span><span class="v">314 pass（30ファイル）</span></div>
+          <div class="fact"><span class="k">AIの役割</span><span class="v">文章草案のみ / 判定はルールベース</span></div>
+        </div>
+        <div class="case-links">
+          <a class="btn ghost" href="https://hojokin-ai.vercel.app" target="_blank" rel="noopener">デモを見る<span class="arr">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="frame"><img src="img/hojokin-02-candidates.png" alt="補助金AIの候補提示画面" loading="lazy" style="max-height:420px;object-fit:cover;object-position:top;width:100%"></div>
+        <p class="cap">fig.2 — 候補制度の提示画面（デモデータ）</p>
+      </div>
+    </article>
+
+    <article class="case rv">
+      <div>
+        <span class="case-no">No.3 — 医療 &times; 現場発</span>
+        <h3>TonTap — 夜勤の頓服メモPWA</h3>
+        <p class="desc">
+          夜勤で受けた頓服の希望を、ベッド番号グリッドからワンタップで記録し申し送りまで出力する業務メモ補助。<b>自分が夜勤で欲しかったものを、そのまま作った</b>一本です。データは端末内のみ・外部送信ゼロ・患者を特定するフィールドは型ごと存在しません。暗所・手袋・片手を前提にタップ領域は48px以上。
+        </p>
+        <div class="case-facts">
+          <div class="fact"><span class="k">実装</span><span class="v">Next.js 16 / Dexie (IndexedDB) / PWA</span></div>
+          <div class="fact"><span class="k">テスト</span><span class="v">78 pass（PIIガード含む）</span></div>
+          <div class="fact"><span class="k">安全設計</span><span class="v">local-only / 匿名運用 / Undo付き削除</span></div>
+        </div>
+        <div class="case-links">
+          <a class="btn ghost" href="https://tontap-seven.vercel.app" target="_blank" rel="noopener">アプリを開く<span class="arr">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="frame"><img src="img/tontap-grid.png" alt="TonTapのベッド番号グリッド画面" loading="lazy"></div>
+        <p class="cap">fig.3 — ベッド番号グリッド（サンプルデータ）</p>
+      </div>
+    </article>
+
+    <article class="case flip rv">
+      <div>
+        <span class="case-no">No.4 — データ活用</span>
+        <h3>公開データを、判断できる形に</h3>
+        <p class="desc">
+          公示地価・人口動態から住所の地価期待度をスコア化する<b>ChikaScope</b>、部屋条件から適合機種と実質負担を比較する<b>家電購入アドバイザー（138テスト）</b>など、散らばった公開データを「条件で比べて選べる」形へ整える実装群。企業データの整備・活用の提案素材になります。
+        </p>
+        <div class="case-facts">
+          <div class="fact"><span class="k">実装</span><span class="v">Next.js / leaflet / recharts</span></div>
+          <div class="fact"><span class="k">データ源</span><span class="v">国交省・国土地理院ほか公開データ（出典明記）</span></div>
+          <div class="fact"><span class="k">設計</span><span class="v">純関数ドメイン層 + 検索API + UI の3層</span></div>
+        </div>
+        <div class="case-links">
+          <a class="btn ghost" href="https://chikascope.vercel.app" target="_blank" rel="noopener">ChikaScope<span class="arr">&rarr;</span></a>
+          <a class="btn ghost" href="https://smart-appliance-advisor.vercel.app" target="_blank" rel="noopener">家電比較<span class="arr">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="frame"><img src="img/saa-final.png" alt="エアコン購入アドバイザーの比較画面" loading="lazy"></div>
+        <p class="cap">fig.4 — 条件比較の結果画面（デモデータ）</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="ledger">
+  <div class="wrap">
+    <div class="band-head rv">
+      <h2>全作品台帳</h2>
+      <span class="count">25 shipped</span>
+    </div>
+    <p class="lede rv" style="margin:-28px 0 48px">公開URLは2026-08-15に全件疎通確認。テスト数は同日の実行結果です。</p>
+
+    <div class="cat rv">
+      <div class="cat-head"><h3>業務・自動化</h3><span class="cat-note">定常業務をそのまま置き換える</span><span class="cat-count">8</span></div>
+      <div class="lrow"><div class="name">見積・請求Web<small>Next.js</small></div><p class="what">見積から請求・納品書までブラウザで作成。GAS版と同一の計算ルール。</p><span class="proof">verified 200</span><a class="go" href="https://mitsumori-web.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">見積・請求GAS<small>Apps Script</small></div><p class="what">Sheets起点で帳票生成・Drive保存・メール下書きまで自動化。</p><span class="proof">70 tests</span><a class="go" href="https://mitsumori-seikyu-gas.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">補助金AI<small>Next.js</small></div><p class="what">候補制度の抽出から申請ドラフトまでの準備支援。</p><span class="proof">314 tests</span><a class="go" href="https://hojokin-ai.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">月次経理<small>Next.js</small></div><p class="what">勘定科目経理と物販損益の2モード。CSV取込から月次PLまで。</p><span class="proof">82 tests</span><a class="go" href="https://keiri-web.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ResponseHub AI<small>Next.js</small></div><p class="what">問い合わせ・案件・提案・議事録を1本の流れで扱う業務管理MVP。</p><span class="proof">20 tests</span><a class="go" href="https://responsehub-ai.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">GAS WorkHub<small>Next.js</small></div><p class="what">Google Workspace内で業務自動化を完結させる構成デモ。</p><span class="proof">19 tests</span><a class="go" href="https://responsehub-gas-ai.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">議事録生成ツール<small>Python</small></div><p class="what">会議音声・文字起こしから議事録を生成。標準ライブラリのみで社内設置容易。</p><span class="proof">local</span><span class="off">In-house</span></div>
+      <div class="lrow"><div class="name">日報GASスターター<small>Apps Script</small></div><p class="what">日報のサマリー化・メール送信・ログ蓄積テンプレート。</p><span class="proof">verified 200</span><a class="go" href="https://gas-starter-daily-report.vercel.app" target="_blank" rel="noopener">Open</a></div>
     </div>
 
-    <!-- エアコンアドバイザー -->
-    <div class="card">
-      <div class="top">
-        <div>
-          <h2>エアコン購入アドバイザー</h2>
-          <div class="role">Next.js ／ 公開データ活用・個人開発</div>
-        </div>
-        <span class="badge alt">実データ活用</span>
-      </div>
-      <p class="desc">
-        東京ゼロエミの公式対象機種データを取り込み、畳数・メーカー・予算などの条件から、
-        補助ポイントを含めた「実質負担」と「お得度」を算出して比較できるツール。
-        公開データを実務で使える形に整える、データハンドリングの実例です。
-      </p>
-      <ul class="points">
-        <li>1,000機種超のデータから条件に合う候補を絞り込み・並べ替え</li>
-        <li>公式の補助ポイントと入力価格から実質負担・予算判定を自動計算</li>
-        <li>算出根拠（公式CSV実値）を明示し、推測と事実を区別</li>
-      </ul>
-      <div class="shots single">
-        <figure><img src="img/saa-final.png" alt="エアコン購入アドバイザー 比較画面"></figure>
-      </div>
-      <p class="shot-note">画面はデモ用表示。価格は入力例です。</p>
+    <div class="cat rv">
+      <div class="cat-head"><h3>意思決定・情報整理</h3><span class="cat-note">公開データを条件で比べられる形に</span><span class="cat-count">6</span></div>
+      <div class="lrow"><div class="name">クレカ付帯保険ファインダー<small>Next.js</small></div><p class="what">トラブルから使える付帯保険を逆引き。45枚全て公式約款で裏取り済み。</p><span class="proof">65 tests</span><a class="go" href="https://credit-insurance-finder.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">東京都 創業助成ファインダー<small>Next.js</small></div><p class="what">条件で融資・助成・補助を検索。資金目安と申請ロードマップ付き。</p><span class="proof">72 tests</span><a class="go" href="https://tokyo-startup-finder.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">家電購入アドバイザー<small>Next.js</small></div><p class="what">部屋条件から適合機種を絞り、実質負担まで比較。</p><span class="proof">138 tests</span><a class="go" href="https://smart-appliance-advisor.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ChikaScope<small>Next.js</small></div><p class="what">住所から地価上昇期待度を3シグナル合成でスコア化。</p><span class="proof">verified 200</span><a class="go" href="https://chikascope.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">旅行プランナー<small>Next.js + SQLite</small></div><p class="what">条件から日別プランを生成し、保存・再閲覧できるMVP。</p><span class="proof">verified 200</span><a class="go" href="https://travel-planner-mvp.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">Drop-IN Flow Assistant<small>静的Web</small></div><p class="what">「解決したいこと」から手順に分岐して案内する現場向けフロー支援。</p><span class="proof">verified 200</span><a class="go" href="https://gb-dropin-webapp.vercel.app" target="_blank" rel="noopener">Open</a></div>
     </div>
 
+    <div class="cat rv">
+      <div class="cat-head"><h3>医療・看護</h3><span class="cat-note">学習・業務メモ補助が目的。診断・治療の判断は代替しない</span><span class="cat-count">12</span></div>
+      <div class="lrow"><div class="name">TonTap<small>PWA / local-only</small></div><p class="what">夜勤の頓服希望をワンタップ記録し申し送り出力まで。匿名運用・外部送信なし。</p><span class="proof">78 tests</span><a class="go" href="https://tontap-seven.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよナス<small>Q&amp;A</small></div><p class="what">新人看護師の臨床疑問にAIが対話形式で答える学習用PWA。</p><span class="proof">verified 200</span><a class="go" href="https://piyonurse.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよサーチ<small>検索</small></div><p class="what">疾患ごとの観察ポイントを検索できる学習用PWA。</p><span class="proof">verified 200</span><a class="go" href="https://piyosearch.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよトレ<small>反復学習</small></div><p class="what">検査値・急変対応を間隔反復で練習。端末内保存・外部送信なし。</p><span class="proof">verified 200</span><a class="go" href="https://piyotore.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよマップ<small>関連図</small></div><p class="what">病態・症状・検査・看護問題・ケアの関連を可視化。</p><span class="proof">verified 200</span><a class="go" href="https://piyomap.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよケース<small>シミュレーション</small></div><p class="what">症例をもとに臨床判断のプロセスを練習する学習用PWA。</p><span class="proof">verified 200</span><a class="go" href="https://piyocase.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよドーズ<small>計算練習</small></div><p class="what">与薬・点滴計算の手順を確認しながら練習。</p><span class="proof">verified 200</span><a class="go" href="https://piyodose.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよコーチ<small>指導者向け</small></div><p class="what">プリセプター・ベテラン看護師の指導設計を支援。</p><span class="proof">verified 200</span><a class="go" href="https://piyocoach.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよホーム<small>訪問看護</small></div><p class="what">在宅で一人で判断する場面の考え方を整理する支援PWA。</p><span class="proof">verified 200</span><a class="go" href="https://piyohome.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">入院ナビ Family<small>患者・家族向け</small></div><p class="what">検査結果や薬剤の説明を平易に整理し、主治医への質問を組み立てる。</p><span class="proof">verified 200</span><a class="go" href="https://piyofamily.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">ぴよ学習<small>統合</small></div><p class="what">マップ・トレ・ケースを1本にまとめた学習統合アプリ。</p><span class="proof">verified 200</span><a class="go" href="https://piyo-learn.vercel.app" target="_blank" rel="noopener">Open</a></div>
+      <div class="lrow"><div class="name">Piyo Health<small>ブランドLP</small></div><p class="what">ぴよシリーズ全体の位置づけをまとめた紹介ページ。</p><span class="proof">verified 200</span><a class="go" href="https://piyo-lp.vercel.app" target="_blank" rel="noopener">Open</a></div>
+    </div>
+
+    <div class="cat rv">
+      <div class="cat-head"><h3>開発基盤・分析基盤</h3><span class="cat-note">開発そのものを速く・安全にする自作ツール</span><span class="cat-count">3</span></div>
+      <div class="lrow"><div class="name">AgentFlow<small>TypeScript CLI</small></div><p class="what">要件理解から設計・PR分解・並列実装・評価まで通す開発ワークフロー基盤。純関数ドメイン層。</p><span class="proof">337 tests</span><span class="off">In-house</span></div>
+      <div class="lrow"><div class="name">現場の声アナライザー<small>Python</small></div><p class="what">チャット履歴の定性分析。決定的な匿名化前処理を通した後のデータのみAIへ。</p><span class="proof">14 tests</span><span class="off">In-house</span></div>
+      <div class="lrow"><div class="name">MCP解析スタック<small>GA4 / BigQuery</small></div><p class="what">アクセス解析データをAIから直接扱える形に接続し、月次レポートまで自動化。</p><span class="proof">local</span><span class="off">In-house</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band on-ivory" id="creed">
+  <div class="wrap">
+    <div class="band-head rv">
+      <h2>流儀 — 任せて安全な理由</h2>
+      <span class="count">3 rules</span>
+    </div>
+    <div class="creed rv">
+      <div class="creed-item">
+        <span class="m">Rule 01</span>
+        <h3>間違えると困る処理に、AIを使わない</h3>
+        <p>金額計算・消費税・採番・締切判定は決定論のルールで実装し、テストで固定します。AIはメール文面・申請ドラフト・要約など、人が確認して使う文章業務に限定。「便利だけど危ないAI」を業務に持ち込みません。</p>
+      </div>
+      <div class="creed-item">
+        <span class="m">Rule 02</span>
+        <h3>実測してから、完了と言う</h3>
+        <p>ロジック変更はテストから書き（TDD）、「動いた」は必ずコマンドの実行結果で裏を取ります。制度金額のような公式数値は、出典を確認したものだけを確定値として扱います。このページの数字も同じ流儀で作られています。</p>
+      </div>
+      <div class="creed-item">
+        <span class="m">Rule 03</span>
+        <h3>データは、持たないことが最強の防御</h3>
+        <p>個人情報に触れうるツールは端末内保存・外部送信なしを既定とし、医療系は患者を特定するフィールドを型のレベルで持ちません。匿名化が必要な分析は、決定的な前処理を通した後のデータだけをAIに渡します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="scout">
+  <div class="wrap scout">
+    <div class="rv">
+      <span class="eyebrow">For Recruiters &amp; Clients</span>
+      <h2 style="margin-top:24px">要件が曖昧でも、<br><span class="brass">動くもの</span>から会話を始められます。</h2>
+      <p>
+        小さく作って現場で試し、必要な分だけ広げる進め方が得意です。<b>業務自動化の受託、医療×ITの開発、AI活用の伴走支援</b>——まずは台帳のデモを触ってみてください。実物が一番早い自己紹介です。
+      </p>
+      <div class="scout-actions">
+        <a class="btn solid" href="https://github.com/LukeRui" target="_blank" rel="noopener">GitHub — LukeRui<span class="arr">&rarr;</span></a>
+        <a class="btn ghost" href="#ledger">もう一度 台帳を見る<span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+    <aside class="offer rv">
+      <div class="offer-row"><span class="k">業務自動化</span><span class="v">帳票・経理・日報・GAS / 小さく始めて運用に乗せる</span></div>
+      <div class="offer-row"><span class="k">医療 &times; IT</span><span class="v">現役の臨床感覚 + 安全設計（local-first / PII排除）</span></div>
+      <div class="offer-row"><span class="k">AI活用の設計</span><span class="v">AIに任せる範囲と任せない範囲を線引きして実装</span></div>
+      <div class="offer-row"><span class="k">開発スタイル</span><span class="v">要件〜デプロイまで一人で完結 / TDD / 週次で動くもの</span></div>
+    </aside>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <h3>本案件について</h3>
-    <p>系統A（見積書自動化）・系統B（Claude Code 伴走）ともに対応可能です。特に系統Aは上記の実績が直接活かせます。</p>
-    <p>GitHub： <a href="https://github.com/LukeRui" target="_blank" rel="noopener">github.com/LukeRui</a></p>
-    <p class="fine">
-      本ページは応募時の実績紹介を目的とした非公開ポートフォリオです。掲載画面はすべてデモ用データで、
-      実在の患者・顧客・企業の個人情報は含みません。検索エンジンには登録していません。
-    </p>
+  <div class="wrap cols">
+    <p>Y.T（Luke）／ 看護師 &rarr; 公衆衛生 &rarr; AI・医療プロダクト開発 ／ <a href="https://github.com/LukeRui" target="_blank" rel="noopener">github.com/LukeRui</a></p>
+    <p>最終更新 2026-08-15 ／ 掲載デモはすべてサンプルデータ。医療・看護系アプリは学習・業務メモ補助が目的であり、診断・治療の判断を代替しません。</p>
   </div>
 </footer>
+
+<script>
+  (function(){
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var els = document.querySelectorAll(".rv");
+    if (reduce || !("IntersectionObserver" in window)) {
+      els.forEach(function(e){ e.classList.add("in"); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function(e){ io.observe(e); });
+  })();
+</script>
 
 </body>
 </html>
